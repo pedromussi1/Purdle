@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-29",
+  "game": "ladder",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "dense",
+  "end": "clone",
+  "optimal_steps": 7,
+  "optimal_path": [
+    "dense",
+    "tense",
+    "tease",
+    "cease",
+    "chase",
+    "chose",
+    "close",
+    "clone"
+  ],
+  "theme": null,
+  "difficulty_similarity": 0.22713938355445862,
+  "generated_by": "fallback"
+}
