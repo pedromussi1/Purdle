@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-29",
+  "game": "synonymy",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "deity",
+  "end": "dolly",
+  "optimal_steps": 7,
+  "optimal_path": [
+    "deity",
+    "devil",
+    "enemy",
+    "rival",
+    "mates",
+    "girls",
+    "dolls",
+    "dolly"
+  ],
+  "n_optimal_paths": 3,
+  "min_layer_width": 2,
+  "theme": null,
+  "threshold": 0.5,
+  "generated_by": "fallback"
+}
