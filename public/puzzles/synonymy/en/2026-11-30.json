@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-30",
+  "game": "synonymy",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "marsh",
+  "end": "stood",
+  "optimal_steps": 7,
+  "optimal_path": [
+    "marsh",
+    "swamp",
+    "drain",
+    "leaks",
+    "loose",
+    "tight",
+    "holds",
+    "stood"
+  ],
+  "n_optimal_paths": 8,
+  "min_layer_width": 3,
+  "theme": null,
+  "threshold": 0.5,
+  "generated_by": "fallback"
+}
