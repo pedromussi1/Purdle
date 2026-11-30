@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-30",
+  "game": "ladder",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "marsh",
+  "end": "witch",
+  "optimal_steps": 4,
+  "optimal_path": [
+    "marsh",
+    "march",
+    "match",
+    "watch",
+    "witch"
+  ],
+  "theme": null,
+  "difficulty_similarity": 0.24110537767410278,
+  "generated_by": "fallback"
+}
