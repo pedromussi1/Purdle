@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-02",
+  "game": "synonymy",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "spray",
+  "end": "weave",
+  "optimal_steps": 4,
+  "optimal_path": [
+    "spray",
+    "paint",
+    "stain",
+    "cloth",
+    "weave"
+  ],
+  "n_optimal_paths": 5,
+  "min_layer_width": 2,
+  "theme": null,
+  "threshold": 0.5,
+  "generated_by": "fallback"
+}
