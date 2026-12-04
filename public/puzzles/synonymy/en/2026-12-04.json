@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-04",
+  "game": "synonymy",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "couch",
+  "end": "sweep",
+  "optimal_steps": 6,
+  "optimal_path": [
+    "couch",
+    "rooms",
+    "walls",
+    "sides",
+    "edged",
+    "swept",
+    "sweep"
+  ],
+  "n_optimal_paths": 7,
+  "min_layer_width": 4,
+  "theme": null,
+  "threshold": 0.5,
+  "generated_by": "fallback"
+}
