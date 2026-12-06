@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-06",
+  "game": "ladder",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "lover",
+  "end": "joker",
+  "optimal_steps": 4,
+  "optimal_path": [
+    "lover",
+    "lower",
+    "power",
+    "poker",
+    "joker"
+  ],
+  "theme": null,
+  "difficulty_similarity": 0.26262643933296204,
+  "generated_by": "fallback"
+}
