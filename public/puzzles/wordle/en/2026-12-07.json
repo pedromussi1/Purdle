@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-07",
+  "game": "wordle",
+  "lang": "en",
+  "schema_version": 1,
+  "solution": "ratio",
+  "difficulty": null,
+  "theme": null,
+  "etymology": null,
+  "generated_by": "fallback"
+}
