@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-09",
+  "game": "ladder",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "dried",
+  "end": "steer",
+  "optimal_steps": 7,
+  "optimal_path": [
+    "dried",
+    "cried",
+    "creed",
+    "creek",
+    "cheek",
+    "cheer",
+    "sheer",
+    "steer"
+  ],
+  "theme": null,
+  "difficulty_similarity": 0.18946640193462372,
+  "generated_by": "fallback"
+}
