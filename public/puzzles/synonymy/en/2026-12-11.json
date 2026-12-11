@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-11",
+  "game": "synonymy",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "feast",
+  "end": "fried",
+  "optimal_steps": 3,
+  "optimal_path": [
+    "feast",
+    "meals",
+    "fries",
+    "fried"
+  ],
+  "n_optimal_paths": 6,
+  "min_layer_width": 2,
+  "theme": null,
+  "threshold": 0.5,
+  "generated_by": "fallback"
+}
