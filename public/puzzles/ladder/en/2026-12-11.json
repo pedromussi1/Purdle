@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-11",
+  "game": "ladder",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "feast",
+  "end": "weave",
+  "optimal_steps": 4,
+  "optimal_path": [
+    "feast",
+    "least",
+    "lease",
+    "leave",
+    "weave"
+  ],
+  "theme": null,
+  "difficulty_similarity": 0.12460178136825562,
+  "generated_by": "fallback"
+}
