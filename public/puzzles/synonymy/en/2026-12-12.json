@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-12",
+  "game": "synonymy",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "stall",
+  "end": "adult",
+  "optimal_steps": 7,
+  "optimal_path": [
+    "stall",
+    "flush",
+    "clean",
+    "fresh",
+    "newly",
+    "newer",
+    "older",
+    "adult"
+  ],
+  "n_optimal_paths": 8,
+  "min_layer_width": 2,
+  "theme": null,
+  "threshold": 0.5,
+  "generated_by": "fallback"
+}
