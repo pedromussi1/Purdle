@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-12",
+  "game": "ladder",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "stall",
+  "end": "storm",
+  "optimal_steps": 6,
+  "optimal_path": [
+    "stall",
+    "shall",
+    "shale",
+    "share",
+    "stare",
+    "store",
+    "storm"
+  ],
+  "theme": null,
+  "difficulty_similarity": 0.3073907196521759,
+  "generated_by": "fallback"
+}
