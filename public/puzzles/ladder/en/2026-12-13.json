@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-13",
+  "game": "ladder",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "hurry",
+  "end": "mercy",
+  "optimal_steps": 4,
+  "optimal_path": [
+    "hurry",
+    "furry",
+    "ferry",
+    "merry",
+    "mercy"
+  ],
+  "theme": null,
+  "difficulty_similarity": 0.1873275488615036,
+  "generated_by": "fallback"
+}
