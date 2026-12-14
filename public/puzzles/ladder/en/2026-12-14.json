@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-14",
+  "game": "ladder",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "meant",
+  "end": "heard",
+  "optimal_steps": 5,
+  "optimal_path": [
+    "meant",
+    "means",
+    "beans",
+    "bears",
+    "hears",
+    "heard"
+  ],
+  "theme": null,
+  "difficulty_similarity": 0.20997026562690735,
+  "generated_by": "fallback"
+}
