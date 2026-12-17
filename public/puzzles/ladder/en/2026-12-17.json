@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-17",
+  "game": "ladder",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "jelly",
+  "end": "board",
+  "optimal_steps": 7,
+  "optimal_path": [
+    "jelly",
+    "belly",
+    "bells",
+    "belts",
+    "beats",
+    "bears",
+    "beard",
+    "board"
+  ],
+  "theme": null,
+  "difficulty_similarity": 0.36829692125320435,
+  "generated_by": "fallback"
+}
