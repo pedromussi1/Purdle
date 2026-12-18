@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-18",
+  "game": "synonymy",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "fetus",
+  "end": "goofy",
+  "optimal_steps": 7,
+  "optimal_path": [
+    "fetus",
+    "child",
+    "youth",
+    "girls",
+    "chick",
+    "bunny",
+    "fairy",
+    "goofy"
+  ],
+  "n_optimal_paths": 6,
+  "min_layer_width": 2,
+  "theme": null,
+  "threshold": 0.5,
+  "generated_by": "fallback"
+}
