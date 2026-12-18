@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-18",
+  "game": "ladder",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "fever",
+  "end": "motel",
+  "optimal_steps": 7,
+  "optimal_path": [
+    "fever",
+    "lever",
+    "lover",
+    "loves",
+    "moves",
+    "modes",
+    "model",
+    "motel"
+  ],
+  "theme": null,
+  "difficulty_similarity": 0.15160945057868958,
+  "generated_by": "fallback"
+}
