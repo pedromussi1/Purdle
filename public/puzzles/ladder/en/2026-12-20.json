@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-20",
+  "game": "ladder",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "stern",
+  "end": "plain",
+  "optimal_steps": 4,
+  "optimal_path": [
+    "stern",
+    "stein",
+    "stain",
+    "slain",
+    "plain"
+  ],
+  "theme": null,
+  "difficulty_similarity": 0.16990530490875244,
+  "generated_by": "fallback"
+}
