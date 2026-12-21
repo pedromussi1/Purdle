@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-21",
+  "game": "ladder",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "boost",
+  "end": "chose",
+  "optimal_steps": 7,
+  "optimal_path": [
+    "boost",
+    "boast",
+    "beast",
+    "least",
+    "lease",
+    "cease",
+    "chase",
+    "chose"
+  ],
+  "theme": null,
+  "difficulty_similarity": 0.3211044371128082,
+  "generated_by": "fallback"
+}
