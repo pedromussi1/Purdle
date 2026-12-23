@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-23",
+  "game": "ladder",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "owing",
+  "end": "saint",
+  "optimal_steps": 4,
+  "optimal_path": [
+    "owing",
+    "swing",
+    "sting",
+    "stint",
+    "saint"
+  ],
+  "theme": null,
+  "difficulty_similarity": 0.25862234830856323,
+  "generated_by": "fallback"
+}
