@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-24",
+  "game": "synonymy",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "ankle",
+  "end": "guess",
+  "optimal_steps": 7,
+  "optimal_path": [
+    "ankle",
+    "wrist",
+    "limbs",
+    "nerve",
+    "brain",
+    "minds",
+    "think",
+    "guess"
+  ],
+  "n_optimal_paths": 6,
+  "min_layer_width": 2,
+  "theme": null,
+  "threshold": 0.5,
+  "generated_by": "fallback"
+}
