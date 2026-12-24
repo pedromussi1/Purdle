@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-24",
+  "game": "ladder",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "arise",
+  "end": "globe",
+  "optimal_steps": 6,
+  "optimal_path": [
+    "arise",
+    "arose",
+    "prose",
+    "prove",
+    "grove",
+    "glove",
+    "globe"
+  ],
+  "theme": null,
+  "difficulty_similarity": 0.2768149673938751,
+  "generated_by": "fallback"
+}
