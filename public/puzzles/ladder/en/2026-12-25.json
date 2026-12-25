@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-25",
+  "game": "ladder",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "fairy",
+  "end": "stint",
+  "optimal_steps": 7,
+  "optimal_path": [
+    "fairy",
+    "hairy",
+    "hairs",
+    "pairs",
+    "pains",
+    "paint",
+    "saint",
+    "stint"
+  ],
+  "theme": null,
+  "difficulty_similarity": 0.15610641241073608,
+  "generated_by": "fallback"
+}
