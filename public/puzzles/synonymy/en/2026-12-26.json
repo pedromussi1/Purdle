@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-26",
+  "game": "synonymy",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "novel",
+  "end": "demon",
+  "optimal_steps": 6,
+  "optimal_path": [
+    "novel",
+    "books",
+    "bible",
+    "faith",
+    "deity",
+    "devil",
+    "demon"
+  ],
+  "n_optimal_paths": 4,
+  "min_layer_width": 2,
+  "theme": null,
+  "threshold": 0.5,
+  "generated_by": "fallback"
+}
