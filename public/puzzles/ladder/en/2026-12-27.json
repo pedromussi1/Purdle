@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-27",
+  "game": "ladder",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "dying",
+  "end": "trick",
+  "optimal_steps": 5,
+  "optimal_path": [
+    "dying",
+    "tying",
+    "thing",
+    "think",
+    "thick",
+    "trick"
+  ],
+  "theme": null,
+  "difficulty_similarity": 0.3335888981819153,
+  "generated_by": "fallback"
+}
