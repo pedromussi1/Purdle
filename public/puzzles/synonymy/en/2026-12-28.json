@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-28",
+  "game": "synonymy",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "erase",
+  "end": "slain",
+  "optimal_steps": 4,
+  "optimal_path": [
+    "erase",
+    "clean",
+    "smoke",
+    "death",
+    "slain"
+  ],
+  "n_optimal_paths": 4,
+  "min_layer_width": 2,
+  "theme": null,
+  "threshold": 0.5,
+  "generated_by": "fallback"
+}
