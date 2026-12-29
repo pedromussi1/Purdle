@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-29",
+  "game": "synonymy",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "stain",
+  "end": "grown",
+  "optimal_steps": 5,
+  "optimal_path": [
+    "stain",
+    "cloth",
+    "shirt",
+    "sized",
+    "grows",
+    "grown"
+  ],
+  "n_optimal_paths": 12,
+  "min_layer_width": 2,
+  "theme": null,
+  "threshold": 0.5,
+  "generated_by": "fallback"
+}
