@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-29",
+  "game": "ladder",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "stake",
+  "end": "fence",
+  "optimal_steps": 7,
+  "optimal_path": [
+    "stake",
+    "state",
+    "slate",
+    "plate",
+    "place",
+    "peace",
+    "pence",
+    "fence"
+  ],
+  "theme": null,
+  "difficulty_similarity": 0.36960840225219727,
+  "generated_by": "fallback"
+}
