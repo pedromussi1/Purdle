@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "game": "ladder",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "blush",
+  "end": "smash",
+  "optimal_steps": 4,
+  "optimal_path": [
+    "blush",
+    "flush",
+    "flash",
+    "slash",
+    "smash"
+  ],
+  "theme": null,
+  "difficulty_similarity": 0.22242659330368042,
+  "generated_by": "fallback"
+}
