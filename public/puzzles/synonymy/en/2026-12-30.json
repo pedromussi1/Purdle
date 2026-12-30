@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-30",
+  "game": "synonymy",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "board",
+  "end": "timer",
+  "optimal_steps": 7,
+  "optimal_path": [
+    "board",
+    "chess",
+    "moves",
+    "dance",
+    "music",
+    "tempo",
+    "clock",
+    "timer"
+  ],
+  "n_optimal_paths": 7,
+  "min_layer_width": 2,
+  "theme": null,
+  "threshold": 0.5,
+  "generated_by": "fallback"
+}
