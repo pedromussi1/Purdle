@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-31",
+  "game": "ladder",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "tweet",
+  "end": "spear",
+  "optimal_steps": 4,
+  "optimal_path": [
+    "tweet",
+    "sweet",
+    "sweat",
+    "swear",
+    "spear"
+  ],
+  "theme": null,
+  "difficulty_similarity": 0.2249976098537445,
+  "generated_by": "fallback"
+}
