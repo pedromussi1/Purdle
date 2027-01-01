@@ -1,0 +1,22 @@
+{
+  "date": "2027-01-01",
+  "game": "ladder",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "tiger",
+  "end": "linen",
+  "optimal_steps": 7,
+  "optimal_path": [
+    "tiger",
+    "timer",
+    "timed",
+    "tired",
+    "fired",
+    "fined",
+    "lined",
+    "linen"
+  ],
+  "theme": null,
+  "difficulty_similarity": 0.040132660418748856,
+  "generated_by": "fallback"
+}
