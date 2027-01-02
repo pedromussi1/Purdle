@@ -1,0 +1,22 @@
+{
+  "date": "2027-01-02",
+  "game": "ladder",
+  "lang": "en",
+  "schema_version": 1,
+  "start": "shook",
+  "end": "check",
+  "optimal_steps": 7,
+  "optimal_path": [
+    "shook",
+    "shock",
+    "stock",
+    "stick",
+    "slick",
+    "click",
+    "chick",
+    "check"
+  ],
+  "theme": null,
+  "difficulty_similarity": 0.223867729306221,
+  "generated_by": "fallback"
+}
